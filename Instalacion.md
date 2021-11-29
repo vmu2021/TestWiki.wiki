@@ -6,5 +6,6 @@
 
 Finalizar con `npm install`
 
+Limpiar las ramas creadas
 
 Volver a Home [Home](Home)
