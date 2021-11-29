@@ -7,4 +7,4 @@
 Finalizar con `npm install`
 
 
-Volver a Home [Home](https://github.com/vmu2021/TestWiki.wiki.git)
+Volver a Home [Home](Home)
