@@ -1,0 +1,3 @@
+- [x] Estudiar
+- [x] Realizar los ejercicios
+- [x] Aprobar la asignatura
