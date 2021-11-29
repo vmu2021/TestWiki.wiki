@@ -4,6 +4,8 @@
 ....
 ...
 
+Cambio local
+
 Finalizar con `npm install`
 
 Limpiar las ramas creadas
